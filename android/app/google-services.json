@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "482022841429",
+    "project_id": "poultriq-20e07",
+    "storage_bucket": "poultriq-20e07.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:482022841429:android:87f9f156f99a2c650608dc",
+        "android_client_info": {
+          "package_name": "com.poultriq_app.poultriq_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIx69gDd1SV6CCeisoOfPm7o9ROjqaKJ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
